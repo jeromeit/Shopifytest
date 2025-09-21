@@ -1,0 +1,615 @@
+{% doc %}
+  @prompt
+    Create a product recommendations block that can toggle between related products and recently viewed products
+
+{% enddoc %}
+{% assign ai_gen_id = block.id | replace: '_', '' | downcase %}
+
+{% style %}
+  .ai-product-recommendations-{{ ai_gen_id }} {
+    padding: {{ block.settings.section_padding }}px 0;
+  }
+
+  .ai-product-recommendations__container-{{ ai_gen_id }} {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  .ai-product-recommendations__header-{{ ai_gen_id }} {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .ai-product-recommendations__title-{{ ai_gen_id }} {
+    margin: 0;
+    font-size: {{ block.settings.heading_size }}px;
+    color: {{ block.settings.text_color }};
+  }
+
+  .ai-product-recommendations__toggle-{{ ai_gen_id }} {
+    display: flex;
+    background-color: {{ block.settings.toggle_background }};
+    border-radius: {{ block.settings.toggle_border_radius }}px;
+    padding: 4px;
+    border: 1px solid {{ block.settings.toggle_border_color }};}
+
+  .ai-product-recommendations__toggle-button-{{ ai_gen_id }} {
+    padding: 8px 16px;
+    background: none;
+    border: none;
+    border-radius: {{ block.settings.toggle_border_radius | minus: 2 }}px;
+    cursor: pointer;
+    font-size: 14px;
+    color: {{ block.settings.toggle_inactive_color }};
+    transition: all 0.3s ease;
+  }
+
+  .ai-product-recommendations__toggle-button-{{ ai_gen_id }}.active {
+    background-color: {{ block.settings.toggle_active_background }};
+    color: {{ block.settings.toggle_active_color }};
+  }
+
+  .ai-product-recommendations__grid-{{ ai_gen_id }} {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: {{ block.settings.grid_gap }}px;
+  }
+
+  .ai-product-recommendations__card-{{ ai_gen_id }} {
+    background-color: {{ block.settings.card_background }};
+    border-radius: {{ block.settings.card_border_radius }}px;
+    overflow: hidden;
+    border: 1px solid {{ block.settings.card_border_color }};
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .ai-product-recommendations__card-{{ ai_gen_id }}:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+
+  .ai-product-recommendations__image-container-{{ ai_gen_id }} {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1;
+    overflow: hidden;
+  }
+
+  .ai-product-recommendations__image-{{ ai_gen_id }} {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .ai-product-recommendations__image-placeholder-{{ ai_gen_id }} {
+    width: 100%;
+    height: 100%;
+    background-color: #f4f4f4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .ai-product-recommendations__image-placeholder-{{ ai_gen_id }} svg {
+    width: 60%;
+    height: 60%;
+    opacity: 0.3;
+  }
+
+  .ai-product-recommendations__content-{{ ai_gen_id }} {
+    padding: 15px;
+  }
+
+  .ai-product-recommendations__product-title-{{ ai_gen_id }} {
+    margin: 0 0 8px;
+    font-size: 16px;
+    font-weight: 500;
+    color: {{ block.settings.text_color }};
+    text-decoration: none;
+    display: block;
+  }
+
+  .ai-product-recommendations__product-title-{{ ai_gen_id }}:hover {
+    color: {{ block.settings.link_hover_color }};
+  }
+
+  .ai-product-recommendations__price-{{ ai_gen_id }} {
+    font-size: 14px;
+    color: {{ block.settings.price_color }};
+    margin-bottom: 10px;
+  }
+
+  .ai-product-recommendations__price-compare-{{ ai_gen_id }} {
+    text-decoration: line-through;
+    opacity: 0.7;
+    margin-right: 8px;
+  }
+
+  .ai-product-recommendations__button-{{ ai_gen_id }} {
+    width: 100%;
+    padding: 10px;
+    background-color: {{ block.settings.button_background }};
+    color: {{ block.settings.button_text_color }};
+    border: none;
+    border-radius: {{ block.settings.button_border_radius }}px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+  }
+
+  .ai-product-recommendations__button-{{ ai_gen_id }}:hover {
+    background-color: {{ block.settings.button_hover_background }};
+  }
+
+  .ai-product-recommendations__empty-state-{{ ai_gen_id }} {
+    text-align: center;
+    padding: 40px 20px;
+    color: {{ block.settings.text_color }};
+    opacity: 0.7;
+  }
+
+  .ai-product-recommendations__content-section-{{ ai_gen_id }} {
+    display: none;
+  }
+
+  .ai-product-recommendations__content-section-{{ ai_gen_id }}.active {
+    display: block;
+  }
+
+  @media screen and (max-width: 768px) {
+    .ai-product-recommendations__grid-{{ ai_gen_id }} {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 15px;
+    }
+
+    .ai-product-recommendations__header-{{ ai_gen_id }} {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .ai-product-recommendations__toggle-{{ ai_gen_id }} {
+      width: 100%;
+      justify-content: center;
+    }
+
+    .ai-product-recommendations__toggle-button-{{ ai_gen_id }} {
+      flex: 1;
+      text-align: center;
+    }
+  }
+{% endstyle %}
+
+<product-recommendations-{{ ai_gen_id }}
+  class="ai-product-recommendations-{{ ai_gen_id }}"
+  data-product-id="{{ product.id }}"
+  data-limit="{{ block.settings.products_limit }}"
+  {{ block.shopify_attributes }}
+>
+  <div class="ai-product-recommendations__container-{{ ai_gen_id }}">
+    <div class="ai-product-recommendations__header-{{ ai_gen_id }}">
+      <h2 class="ai-product-recommendations__title-{{ ai_gen_id }}">
+        {{ block.settings.heading }}
+      </h2>
+      <div class="ai-product-recommendations__toggle-{{ ai_gen_id }}">
+        <button
+          class="ai-product-recommendations__toggle-button-{{ ai_gen_id }} active"
+          data-type="related">
+          {{ block.settings.related_label }}
+        </button>
+        <button
+          class="ai-product-recommendations__toggle-button-{{ ai_gen_id }}"
+          data-type="recent"
+        >
+          {{ block.settings.recent_label }}
+        </button>
+      </div>
+    </div>
+
+    <div
+      class="ai-product-recommendations__content-section-{{ ai_gen_id }} active"
+      data-section="related"
+    >
+      <div class="ai-product-recommendations__grid-{{ ai_gen_id }}" data-related-products>
+        <div class="ai-product-recommendations__empty-state-{{ ai_gen_id }}">
+          Loading related products...
+        </div></div>
+    </div>
+
+    <div
+      class="ai-product-recommendations__content-section-{{ ai_gen_id }}"
+      data-section="recent"
+    >
+      <div class="ai-product-recommendations__grid-{{ ai_gen_id }}" data-recent-products>
+        <div class="ai-product-recommendations__empty-state-{{ ai_gen_id }}">
+          No recently viewed products
+        </div>
+      </div>
+    </div>
+  </div>
+</product-recommendations-{{ ai_gen_id }}>
+
+<script>
+  (function() {
+    class ProductRecommendations{{ ai_gen_id }} extends HTMLElement {
+      constructor() {
+        super();
+        this.productId = this.dataset.productId;
+        this.limit = parseInt(this.dataset.limit);
+        this.relatedProducts = [];
+        this.recentProducts = [];
+        this.currentType = 'related';
+      }
+
+      connectedCallback() {
+        this.setupEventListeners();
+        this.loadRelatedProducts();
+        this.loadRecentProducts();
+      }
+
+      setupEventListeners() {
+        const toggleButtons = this.querySelectorAll('.ai-product-recommendations__toggle-button-{{ ai_gen_id }}');
+        toggleButtons.forEach(button => {
+          button.addEventListener('click', () => {
+            const type = button.dataset.type;
+            this.switchType(type);
+          });
+        });
+      }
+
+      switchType(type) {
+        if (this.currentType === type) return;
+        
+        this.currentType = type;
+        
+        const toggleButtons = this.querySelectorAll('.ai-product-recommendations__toggle-button-{{ ai_gen_id }}');
+        const contentSections = this.querySelectorAll('.ai-product-recommendations__content-section-{{ ai_gen_id }}');
+        
+        toggleButtons.forEach(button => {
+          button.classList.toggle('active', button.dataset.type === type);
+        });
+        
+        contentSections.forEach(section => {
+          section.classList.toggle('active', section.dataset.section === type);
+        });
+      }
+
+      async loadRelatedProducts() {
+        try {
+          const response = await fetch(`/recommendations/products?section_id=product-recommendations&product_id=${this.productId}&limit=${this.limit}`);
+          const text = await response.text();
+          const parser = new DOMParser();
+          const doc = parser.parseFromString(text, 'text/html');
+          const products = doc.querySelectorAll('.product-item');
+          
+          if (products.length > 0) {
+            this.relatedProducts = Array.from(products).map(product => this.extractProductData(product));
+          } else {
+            const fallbackResponse = await fetch(`/collections/all/products.json?limit=${this.limit}`);
+            const data = await fallbackResponse.json();
+            this.relatedProducts = data.products.filter(p => p.id != this.productId).slice(0, this.limit);
+          }
+          
+          this.renderRelatedProducts();
+        } catch (error) {
+          console.error('Error loading related products:', error);this.renderEmptyState('related', 'Unable to load related products');
+        }
+      }
+
+      extractProductData(productElement) {
+        const title = productElement.querySelector('.product-title')?.textContent?.trim() || 'Product';
+        const price = productElement.querySelector('.product-price')?.textContent?.trim() || '';
+        const url = productElement.querySelector('a')?.href || '#';
+        const image = productElement.querySelector('img')?.src || '';
+        
+        return { title, price, url, image };
+      }
+
+      loadRecentProducts() {
+        const recentProductsData = localStorage.getItem('recentlyViewedProducts');
+        if (recentProductsData) {
+          try {
+            const allRecent = JSON.parse(recentProductsData);
+            this.recentProducts = allRecent
+              .filter(product => product.id != this.productId)
+              .slice(0, this.limit);
+          } catch (error) {
+            console.error('Error parsing recent products:', error);
+          }
+        }
+        this.renderRecentProducts();
+        this.saveCurrentProduct();
+      }
+
+      saveCurrentProduct() {
+        if (!this.productId) return;
+        
+        const currentProduct = {
+          id: this.productId,
+          title:document.querySelector('h1')?.textContent?.trim() || 'Product',
+          url: window.location.pathname,
+          image: document.querySelector('.product-media img')?.src || '',
+          price: document.querySelector('.price')?.textContent?.trim() || '',
+          timestamp: Date.now()
+        };
+
+        let recentProducts = [];
+        try {
+          const stored = localStorage.getItem('recentlyViewedProducts');
+          if (stored) {
+            recentProducts = JSON.parse(stored);
+          }
+        } catch (error) {
+          console.error('Error parsing stored recent products:', error);
+        }
+
+        recentProducts = recentProducts.filter(product => product.id != this.productId);
+        recentProducts.unshift(currentProduct);
+        recentProducts = recentProducts.slice(0,20);
+
+        try {
+          localStorage.setItem('recentlyViewedProducts', JSON.stringify(recentProducts));
+        } catch (error) {
+          console.error('Error saving to localStorage:', error);
+        }
+      }
+
+      renderRelatedProducts() {
+        const container = this.querySelector('[data-related-products]');
+        if (this.relatedProducts.length === 0) {
+          this.renderEmptyState('related', 'No related products found');
+          return;
+        }
+
+        container.innerHTML = this.relatedProducts.map(product => this.createProductCard(product)).join('');
+      }
+
+      renderRecentProducts() {
+        const container = this.querySelector('[data-recent-products]');
+        
+        if (this.recentProducts.length === 0) {
+          this.renderEmptyState('recent', 'No recently viewed products');
+          return;
+        }
+
+        container.innerHTML = this.recentProducts.map(product => this.createProductCard(product)).join('');
+      }
+
+      renderEmptyState(type, message) {
+        const container = this.querySelector(`[data-${type}-products]`);
+        container.innerHTML = `<div class="ai-product-recommendations__empty-state-{{ ai_gen_id }}">${message}</div>`;
+      }
+
+      createProductCard(product) {
+        const imageHtml = product.image 
+          ? `<img src="${product.image}" alt="${product.title}" class="ai-product-recommendations__image-{{ ai_gen_id }}" loading="lazy">`
+          : `<div class="ai-product-recommendations__image-placeholder-{{ ai_gen_id }}">{{ 'product-1' | placeholder_svg_tag }}</div>`;
+
+        return `
+          <div class="ai-product-recommendations__card-{{ ai_gen_id }}">
+            <div class="ai-product-recommendations__image-container-{{ ai_gen_id }}">
+              ${imageHtml}
+            </div>
+            <div class="ai-product-recommendations__content-{{ ai_gen_id }}">
+              <a href="${product.url}" class="ai-product-recommendations__product-title-{{ ai_gen_id }}">
+                ${product.title}
+              </a>
+              ${product.price ? `<div class="ai-product-recommendations__price-{{ ai_gen_id }}">${product.price}</div>` : ''}
+              <a href="${product.url}" class="ai-product-recommendations__button-{{ ai_gen_id }}">
+                View Product
+              </a>
+            </div>
+          </div>
+        `;
+      }
+    }
+
+    customElements.define('product-recommendations-{{ ai_gen_id }}', ProductRecommendations{{ ai_gen_id }});
+  })();
+</script>
+
+{% schema %}
+{
+  "name": "Product recommendations",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Content"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "You might also like"
+    },
+    {
+      "type": "text",
+      "id": "related_label",
+      "label": "Related products label",
+      "default": "Related"
+    },
+    {
+      "type": "text",
+      "id": "recent_label",
+      "label": "Recent products label",
+      "default": "Recently viewed"
+    },
+    {
+      "type": "range",
+      "id": "products_limit",
+      "min": 2,
+      "max": 12,
+      "step": 1,
+      "label": "Products to show",
+      "default": 4
+    },
+    {
+      "type": "header",
+      "content": "Layout"
+    },
+    {
+      "type": "range",
+      "id": "section_padding",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "unit": "px",
+      "label": "Section padding",
+      "default": 40
+    },
+    {
+      "type": "range",
+      "id": "grid_gap",
+      "min": 10,
+      "max": 50,
+      "step": 5,
+      "unit": "px",
+      "label": "Grid gap",
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "heading_size",
+      "min": 16,
+      "max": 48,
+      "step": 2,
+      "unit": "px",
+      "label": "Heading size",
+      "default": 24
+    },
+    {
+      "type": "header",
+      "content": "Toggle style"
+    },
+    {
+      "type": "color",
+      "id": "toggle_background",
+      "label": "Background",
+      "default": "#f4f4f4"
+    },
+    {
+      "type": "color",
+      "id": "toggle_border_color",
+      "label": "Border color",
+      "default": "#e0e0e0"
+    },
+    {
+      "type": "color",
+      "id": "toggle_active_background",
+      "label": "Active background",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "toggle_active_color",
+      "label": "Active text color",
+      "default": "#000000"
+    },
+    {
+      "type": "color",
+      "id": "toggle_inactive_color",
+      "label": "Inactive text color",
+      "default": "#666666"
+    },
+    {
+      "type": "range",
+      "id": "toggle_border_radius",
+      "min": 0,
+      "max": 20,
+      "step": 1,
+      "unit": "px",
+      "label": "Border radius",
+      "default": 6
+    },
+    {
+      "type": "header",
+      "content": "Card style"
+    },
+    {
+      "type": "color",
+      "id": "card_background",
+      "label": "Background",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "card_border_color",
+      "label": "Border color",
+      "default": "#e0e0e0"
+    },
+    {
+      "type": "range",
+      "id": "card_border_radius",
+      "min": 0,
+      "max": 20,
+      "step": 1,
+      "unit": "px",
+      "label": "Border radius",
+      "default": 8
+    },
+    {
+      "type": "header",
+      "content": "Colors"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text color",
+      "default": "#000000"
+    },
+    {
+      "type": "color",
+      "id": "price_color",
+      "label": "Price color",
+      "default": "#666666"
+    },
+    {
+      "type": "color",
+      "id": "link_hover_color",
+      "label": "Link hover color",
+      "default": "#0066cc"
+    },
+    {
+      "type": "header",
+      "content": "Button style"
+    },
+    {
+      "type": "color",
+      "id": "button_background",
+      "label": "Background",
+      "default": "#000000"
+    },
+    {
+      "type": "color",
+      "id": "button_text_color",
+      "label": "Text color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "button_hover_background",
+      "label": "Hover background",
+      "default": "#333333"
+    },
+    {
+      "type": "range",
+      "id": "button_border_radius",
+      "min": 0,
+      "max": 20,
+      "step": 1,
+      "unit": "px",
+      "label": "Border radius",
+      "default": 4
+    }
+  ],
+  "presets": [
+    {
+      "name": "Product recommendations"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,129 @@
+{
+  "sections": {
+    "featured_blog_posts_LUeQmV": {
+      "type": "featured-blog-posts",
+      "blocks": {
+        "image_eVX9V8": {
+          "type": "image",
+          "settings": {
+            "post": "",
+            "buttons_style": "underlined",
+            "override_button_colors": true,
+            "button-background": "#ffffff",
+            "button-text": "#242424",
+            "text_position": "bottom_left",
+            "desktop-caption-heading-size": 28,
+            "desktop-caption-body-text-size": 16,
+            "mobile_text_position": "bottom_left",
+            "mobile-caption-heading-size": 28,
+            "mobile-caption-body-text-size": 16,
+            "caption-text": "#ffffff",
+            "image_overlay": "#242424",
+            "image_overlay_opacity": 0
+          }
+        },
+        "image_LjGqkr": {
+          "type": "image",
+          "settings": {
+            "post": "",
+            "buttons_style": "underlined",
+            "override_button_colors": true,
+            "button-background": "#ffffff",
+            "button-text": "#242424",
+            "text_position": "bottom_left",
+            "desktop-caption-heading-size": 28,
+            "desktop-caption-body-text-size": 16,
+            "mobile_text_position": "bottom_left",
+            "mobile-caption-heading-size": 28,
+            "mobile-caption-body-text-size": 16,
+            "caption-text": "#ffffff",
+            "image_overlay": "#242424",
+            "image_overlay_opacity": 33
+          }
+        }
+      },
+      "block_order": [
+        "image_eVX9V8",
+        "image_LjGqkr"
+      ],
+      "name": "t:sections.featured-blog-posts.name",
+      "settings": {
+        "show_tags": true,
+        "show_date": true,
+        "show_author": true,
+        "show_excerpt": true,
+        "show_read_more": true,
+        "desktop_height": "small",
+        "mobile_height": "extra_large",
+        "slide_navigation_style": "bars",
+        "slide_transition_delay": 7,
+        "section_padding_top": 0,
+        "section_padding_bottom": 0
+      }
+    },
+    "main": {
+      "type": "template--blog",
+      "blocks": {
+        "tag_navigation_c6MPg6": {
+          "type": "tag_navigation",
+          "settings": {
+            "alignment": "center",
+            "layout_style": "grid",
+            "buttons_style": "badges",
+            "override_button_colors": false,
+            "button_background_color": "#e68819",
+            "button_text_color": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "tag_navigation_c6MPg6"
+      ],
+      "settings": {
+        "show_image": true,
+        "image_aspect_ratio": "original",
+        "show_tags": true,
+        "blog_show_date": true,
+        "show_author_name": false,
+        "show_excerpt": true,
+        "show_read_more": true,
+        "heading_font": "heading",
+        "heading_font_size": 28,
+        "alignment": "left",
+        "show_sidebar": false,
+        "show_sidebar_newsletter": true,
+        "newsletter_heading": "<h4>Join our mailing list<\/h4>",
+        "newsletter_description": "<p>Get priority access to events and exclusive offers<\/p>",
+        "newsletter_color_scheme": "white",
+        "show_recent_posts": true,
+        "show_popular_articles_image": true,
+        "popular_article_1": "",
+        "popular_article_2": "",
+        "show_sidebar_dates": true,
+        "sidebar_image_shape": "original",
+        "blog-sidebar-link": "",
+        "blog-sidebar-description": "",
+        "show_blog_tags": false,
+        "show_social_icons": true,
+        "posts_to_show": 8,
+        "posts_per_row": 3
+      }
+    },
+    "1646004249db2dcfc2": {
+      "type": "newsletter",
+      "settings": {
+        "newsletter_heading": "Join our Mailing List",
+        "newsletter_description": "<p>Get priority access to events and exclusive offers<\/p>",
+        "textAlignment": "left",
+        "section_padding_top": 60,
+        "section_padding_bottom": 60,
+        "colors": "light"
+      }
+    }
+  },
+  "order": [
+    "featured_blog_posts_LUeQmV",
+    "main",
+    "1646004249db2dcfc2"
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "sections": {
+    "image_with_text_overlay_mANtUM": {
+      "type": "image-with-text-overlay",
+      "blocks": {
+        "heading_bjnNz6": {
+          "type": "heading",
+          "settings": {
+            "title": "Frequently asked questions",
+            "font_size_desktop": 52,
+            "font_size_mobile": 28,
+            "heading_bottom_spacing": 25
+          }
+        }
+      },
+      "block_order": [
+        "heading_bjnNz6"
+      ],
+      "settings": {
+        "height_desktop": "450px",
+        "text_position_desktop": "center",
+        "text_alignment_desktop": "center",
+        "caption_width_desktop": 66,
+        "height_mobile": "original",
+        "text_position_mobile": "center",
+        "text_alignment_mobile": "center",
+        "section_link": "",
+        "animation_style": "parallax",
+        "section_margin_top": 0,
+        "section_margin_bottom": 0,
+        "text_color": "#f2f2ee",
+        "caption_bg_color": "rgba(0,0,0,0)",
+        "image_overlay_color": "#242424",
+        "image_overlay_opacity": 18
+      }
+    },
+    "navigation_banner_6QfQbg": {
+      "type": "navigation-banner",
+      "settings": {
+        "title": "",
+        "description": "",
+        "banner_linklist": "footer",
+        "collection_list": [],
+        "buttons_style": "filled",
+        "override_button_colors": true,
+        "nav_background_color": "#ece7da",
+        "nav_text_color": "#494949",
+        "section_padding_top": 20,
+        "section_padding_bottom": 20,
+        "layout_style": "slider",
+        "navigation_position": "center",
+        "colors": "white"
+      }
+    },
+    "16457242689a58d7f3": {
+      "type": "accordion",
+      "blocks": {
+        "164572426857089649-0": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Do you ship internationally?",
+            "text": "<p>Yes, we do! We offer international shipping to many countries worldwide. Shipping costs and delivery times vary based on your location and chosen shipping method. At checkout, you’ll see available options and estimated delivery times. If your country isn’t listed, feel free to contact our support team for assistance.<\/p>",
+            "page": "",
+            "open_by_default": false
+          }
+        },
+        "164572426857089649-1": {
+          "type": "tab_content",
+          "settings": {
+            "question": "When will my order be shipped?",
+            "text": "<p>Once you place an order, our team processes it within <strong>1-2 business days<\/strong>. Orders placed over the weekend or on holidays will be processed on the next business day. You’ll receive a confirmation email with tracking details as soon as your order is on its way.<\/p>",
+            "page": "",
+            "open_by_default": false
+          }
+        },
+        "164572426857089649-2": {
+          "type": "tab_content",
+          "settings": {
+            "question": "What is your return policy?",
+            "text": "<p>We want you to love your purchase! If you’re not completely satisfied, you can return or exchange your order within <strong>30 days<\/strong> of receiving it. Items must be <strong>unused and in their original packaging<\/strong>. Unfortunately, personalized or final-sale items cannot be returned. To start a return, visit our <a href=\"#\"><strong>Returns Portal<\/strong><\/a> or contact our team for assistance.<\/p>",
+            "page": "",
+            "open_by_default": false
+          }
+        }
+      },
+      "block_order": [
+        "164572426857089649-0",
+        "164572426857089649-1",
+        "164572426857089649-2"
+      ],
+      "settings": {
+        "title": "",
+        "description": "<h3>Shipping & returns<\/h3>",
+        "faq_icon": "caret",
+        "section_padding_top": 60,
+        "section_padding_bottom": 0,
+        "colors": "white"
+      }
+    },
+    "164572438470d85add": {
+      "type": "accordion",
+      "blocks": {
+        "164572438495310fd3-0": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Is my order confirmed?",
+            "text": "<p>Once your order is placed, you’ll receive an email confirmation with your order details. If you haven’t received it within a few minutes, please check your spam or promotions folder. If you still can’t find it, reach out to us, and we’ll be happy to help!<\/p>",
+            "page": "",
+            "open_by_default": false
+          }
+        },
+        "164572438495310fd3-1": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Can I change my shipping address?",
+            "text": "<p>We process orders quickly, but if you need to update your shipping address, contact us <strong>as soon as possible<\/strong>. If your order hasn’t shipped yet, we’ll do our best to make the change. However, once the order has been dispatched, we’re unable to modify the address.<\/p>",
+            "page": "",
+            "open_by_default": false
+          }
+        },
+        "164572438495310fd3-2": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Can I pre-order sold out items?",
+            "text": "<p>Yes! For select items, we offer a pre-order option, allowing you to reserve products before they’re back in stock. If an item is available for pre-order, you’ll see a <strong>pre-order<\/strong> button on the product page, along with an estimated shipping date. If you have any questions, feel free to reach out!<\/p>",
+            "page": "",
+            "open_by_default": false
+          }
+        }
+      },
+      "block_order": [
+        "164572438495310fd3-0",
+        "164572438495310fd3-1",
+        "164572438495310fd3-2"
+      ],
+      "settings": {
+        "title": "",
+        "description": "<h3>Orders<\/h3>",
+        "faq_icon": "caret",
+        "section_padding_top": 60,
+        "section_padding_bottom": 0,
+        "colors": "white"
+      }
+    },
+    "1645724424d6db0e5a": {
+      "type": "accordion",
+      "blocks": {
+        "164572442464b4aa49-0": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Where do you source your materials from?",
+            "text": "<p>We carefully select our materials from trusted suppliers worldwide, prioritizing <strong>ethically and sustainably sourced metals and gemstones<\/strong>. Our commitment to responsible sourcing ensures that our materials meet high-quality standards while minimizing environmental impact. We also incorporate <strong>recycled metals<\/strong> wherever possible to promote sustainability.<\/p><p><br\/>If you’d like to know more about the origins of a specific piece, feel free to reach out!<\/p>",
+            "page": "",
+            "open_by_default": false
+          }
+        },
+        "164572442464b4aa49-1": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Are your products ethically made?",
+            "text": "<p>Absolutely! Ethical craftsmanship is at the core of our brand. We partner with artisans and manufacturers who follow <strong>fair labor practices<\/strong>, ensuring safe working conditions and fair wages. Additionally, we work towards reducing our environmental footprint by using <strong>responsible production methods<\/strong> and <strong>eco-friendly packaging<\/strong>.<\/p><p>By choosing our jewelry, you’re supporting ethical craftsmanship and sustainability.<\/p>",
+            "page": "",
+            "open_by_default": false
+          }
+        },
+        "164572442464b4aa49-2": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Do you offer gift cards?",
+            "text": "<p>Yes! Our <strong>digital gift cards<\/strong> make the perfect present for any occasion. Available in multiple denominations, they allow your recipient to choose their favorite piece. Gift cards are delivered via email and can be easily redeemed at checkout—no expiration date, no hassle!<\/p><p>Need a last-minute gift? Our digital delivery ensures they’ll receive it instantly.<\/p>",
+            "page": "",
+            "open_by_default": false
+          }
+        },
+        "tab_content_Ac8H6V": {
+          "type": "tab_content",
+          "settings": {
+            "question": "How good is the quality of your gold and silver?",
+            "text": "<p>We take pride in offering <strong>high-quality, durable<\/strong> gold and silver jewelry. Our pieces are crafted using <strong>925 sterling silver<\/strong>, <strong>14k and 18k gold plating<\/strong>, and <strong>solid gold options<\/strong> to ensure lasting beauty. Each piece is carefully designed to be tarnish-resistant and hypoallergenic.<br\/><\/p><p>To maintain their brilliance, we recommend following our <strong>Jewelry Care Guide<\/strong> [link]. If you have any specific questions about the quality of our materials, we’d be happy to assist!<\/p>",
+            "page": "",
+            "open_by_default": false
+          }
+        }
+      },
+      "block_order": [
+        "164572442464b4aa49-0",
+        "164572442464b4aa49-1",
+        "164572442464b4aa49-2",
+        "tab_content_Ac8H6V"
+      ],
+      "settings": {
+        "title": "",
+        "description": "<h3>Our products<\/h3>",
+        "faq_icon": "caret",
+        "section_padding_top": 60,
+        "section_padding_bottom": 40,
+        "colors": "white"
+      }
+    },
+    "collage_NLgYR4": {
+      "type": "collage",
+      "blocks": {
+        "image_9iw6FM": {
+          "type": "image",
+          "settings": {
+            "heading": "Still have questions?",
+            "heading_size": 48,
+            "url": "\/",
+            "button_label": "Contact us",
+            "buttons_style": "filled",
+            "override_button_colors": true,
+            "button_background_color": "#ece7da",
+            "button_color": "#494949",
+            "desktop_position": "md-min-align-center md-min-justify-center",
+            "mobile_position": "md-max-align-center md-max-justify-center",
+            "text_color": "#ffffff",
+            "overlay_color": "rgba(0,0,0,0)"
+          }
+        }
+      },
+      "block_order": [
+        "image_9iw6FM"
+      ],
+      "settings": {
+        "title": "",
+        "description": "",
+        "section_padding_top": 20,
+        "section_padding_bottom": 60,
+        "remove_spacing": true,
+        "section_width": "content",
+        "width_1": "1",
+        "height_1": "6",
+        "width_2": "1.5",
+        "height_2": "6",
+        "width_3": "3",
+        "height_3": "3",
+        "width_4": "2",
+        "height_4": "2",
+        "width_5": "2",
+        "height_5": "2",
+        "width_6": "1",
+        "height_6": "4",
+        "block_alignment": "center",
+        "color_scheme": "white"
+      }
+    }
+  },
+  "order": [
+    "image_with_text_overlay_mANtUM",
+    "navigation_banner_6QfQbg",
+    "16457242689a58d7f3",
+    "164572438470d85add",
+    "1645724424d6db0e5a",
+    "collage_NLgYR4"
+  ]
+}

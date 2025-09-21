@@ -1,0 +1,244 @@
+{
+  "sections": {
+    "image_with_text_overlay_h9kPCd": {
+      "type": "image-with-text-overlay",
+      "blocks": {
+        "heading_ciw3R9": {
+          "type": "heading",
+          "settings": {
+            "title": "Contact us",
+            "font_size_desktop": 57,
+            "font_size_mobile": 28,
+            "heading_bottom_spacing": 25
+          }
+        },
+        "text_iKYjgP": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Have a question, or want a product recommendation? Get in touch.<\/p>",
+            "font_size_desktop": 16,
+            "font_size_mobile": 16,
+            "text_bottom_spacing": 24
+          }
+        }
+      },
+      "block_order": [
+        "heading_ciw3R9",
+        "text_iKYjgP"
+      ],
+      "settings": {
+        "height_desktop": "550px",
+        "text_position_desktop": "center",
+        "text_alignment_desktop": "center",
+        "caption_width_desktop": 50,
+        "height_mobile": "250px",
+        "text_position_mobile": "center",
+        "text_alignment_mobile": "center",
+        "section_link": "",
+        "animation_style": "none",
+        "section_margin_top": 0,
+        "section_margin_bottom": 0,
+        "text_color": "#ffffff",
+        "caption_bg_color": "rgba(0,0,0,0)",
+        "image_overlay_color": "#242424",
+        "image_overlay_opacity": 0
+      }
+    },
+    "057a50d5-3fee-4ea2-a832-2d38f47b959a": {
+      "type": "contact-form",
+      "blocks": {
+        "template--14753984643142__057a50d5-3fee-4ea2-a832-2d38f47b959a-16788945317184afd8-0": {
+          "type": "name_input",
+          "settings": {
+            "required": true,
+            "input_width": "full"
+          }
+        },
+        "template--14753984643142__057a50d5-3fee-4ea2-a832-2d38f47b959a-16788945317184afd8-1": {
+          "type": "email_input",
+          "settings": {
+            "required": true,
+            "input_width": "partial"
+          }
+        },
+        "f03adfd7-1474-4f7a-a28a-c0c1430bd42d": {
+          "type": "tel_input",
+          "settings": {
+            "required": false,
+            "input_width": "partial"
+          }
+        },
+        "fbb2a872-0770-4f56-913c-b7853e33a9c0": {
+          "type": "custom_input",
+          "settings": {
+            "placeholder": "Order number",
+            "required": false,
+            "input_width": "full"
+          }
+        },
+        "template--14753984643142__057a50d5-3fee-4ea2-a832-2d38f47b959a-16788945317184afd8-3": {
+          "type": "message_input",
+          "settings": {
+            "required": false,
+            "input_width": "full"
+          }
+        }
+      },
+      "block_order": [
+        "template--14753984643142__057a50d5-3fee-4ea2-a832-2d38f47b959a-16788945317184afd8-0",
+        "template--14753984643142__057a50d5-3fee-4ea2-a832-2d38f47b959a-16788945317184afd8-1",
+        "f03adfd7-1474-4f7a-a28a-c0c1430bd42d",
+        "fbb2a872-0770-4f56-913c-b7853e33a9c0",
+        "template--14753984643142__057a50d5-3fee-4ea2-a832-2d38f47b959a-16788945317184afd8-3"
+      ],
+      "settings": {
+        "form_width": "narrow",
+        "title": "",
+        "description": "",
+        "section_padding_top": 60,
+        "section_padding_bottom": 60,
+        "section_color_scheme": "white",
+        "override_button_colors": false,
+        "button_background_color": "#e68819",
+        "button_text_color": "#ffffff"
+      }
+    },
+    "1645633383c94b2bb2": {
+      "type": "accordion",
+      "blocks": {
+        "16456333831a200dc8-0": {
+          "type": "tab_content",
+          "settings": {
+            "question": "How long will my order take to arrive?",
+            "text": "<p>Once your order is placed, we process it within <strong>1-2 business days<\/strong>. From there, shipping times depend on your selected method. Standard shipping typically takes <strong>5-7 business days<\/strong>, while express delivery arrives in <strong>2-3 business days<\/strong>. <br\/><br\/>If you’re ordering internationally, please allow <strong>7-14 business days<\/strong>. You’ll receive a tracking number once your order is on its way!<\/p>",
+            "page": "",
+            "open_by_default": false
+          }
+        },
+        "16456333831a200dc8-1": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Can I return or exchange my jewelry if I’m not satisfied?",
+            "text": "<p>We want you to love your jewelry, and if you’re not completely satisfied, we’ve got you covered. You can return or exchange your item within <strong>30 days of delivery<\/strong>, provided it’s in its original condition and packaging. However, personalized or custom-made pieces are <strong>final sale<\/strong>.<br\/><\/p><p>To start a return, visit our <a href=\"#\"><strong>Returns Portal<\/strong><\/a> or reach out to our support team. Please note that return shipping costs may apply.<\/p>",
+            "page": "",
+            "open_by_default": false
+          }
+        },
+        "16456333831a200dc8-2": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Are the materials you use hypoallergenic?",
+            "text": "<p>Yes! Our jewelry is designed for comfort and is made with <strong>hypoallergenic, nickel-free, and lead-free<\/strong> materials. <br\/><br\/>Whether you’re wearing sterling silver, gold-plated, or stainless steel pieces, you can feel confident knowing they are gentle on sensitive skin. If you have specific metal sensitivities, feel free to contact us—we’d be happy to recommend the best options for you!<\/p>",
+            "page": "",
+            "open_by_default": false
+          }
+        },
+        "b8952142-22e1-4b16-b9bd-9e42747928c9": {
+          "type": "tab_content",
+          "settings": {
+            "question": "How do you ensure the ethical sourcing of your materials?",
+            "text": "<p>Ethical sourcing is at the heart of our brand. We work exclusively with suppliers who follow <strong>Fair Trade practices<\/strong>, ensuring fair wages and safe working conditions. <br\/><br\/>Our gemstones are <strong>conflict-free<\/strong>, and we incorporate <strong>recycled metals<\/strong> whenever possible to reduce our environmental footprint. Transparency is a priority, and we continually evaluate our processes to uphold the highest ethical standards.<\/p>",
+            "page": "",
+            "open_by_default": false
+          }
+        },
+        "a379cb7a-ba34-48da-b0af-2b0379b8db62": {
+          "type": "tab_content",
+          "settings": {
+            "question": "How should I care for my jewelry to keep it looking its best?",
+            "text": "<p>Ethical sourcing is at the heart of our brand. We work exclusively with suppliers who follow <strong>Fair Trade practices<\/strong>, ensuring fair wages and safe working conditions. <br\/><br\/>Our gemstones are <strong>conflict-free<\/strong>, and we incorporate <strong>recycled metals<\/strong> whenever possible to reduce our environmental footprint. Transparency is a priority, and we continually evaluate our processes to uphold the highest ethical standards.<\/p>",
+            "page": "",
+            "open_by_default": false
+          }
+        }
+      },
+      "block_order": [
+        "16456333831a200dc8-0",
+        "16456333831a200dc8-1",
+        "16456333831a200dc8-2",
+        "b8952142-22e1-4b16-b9bd-9e42747928c9",
+        "a379cb7a-ba34-48da-b0af-2b0379b8db62"
+      ],
+      "settings": {
+        "title": "Frequently asked questions",
+        "description": "",
+        "faq_icon": "caret",
+        "section_padding_top": 80,
+        "section_padding_bottom": 15,
+        "colors": "light"
+      }
+    },
+    "collage_wzhYzy": {
+      "type": "collage",
+      "blocks": {
+        "image_Ut3XyB": {
+          "type": "image",
+          "settings": {
+            "heading": "Still have questions?",
+            "heading_size": 48,
+            "url": "\/",
+            "button_label": "See FAQs",
+            "buttons_style": "filled",
+            "override_button_colors": false,
+            "button_background_color": "#e68819",
+            "button_color": "#ffffff",
+            "desktop_position": "md-min-align-center md-min-justify-center",
+            "mobile_position": "md-max-align-center md-max-justify-center",
+            "text_color": "#242424",
+            "overlay_color": "#f2efe8"
+          }
+        }
+      },
+      "block_order": [
+        "image_Ut3XyB"
+      ],
+      "settings": {
+        "title": "",
+        "description": "",
+        "section_padding_top": 60,
+        "section_padding_bottom": 60,
+        "remove_spacing": true,
+        "section_width": "content",
+        "width_1": "1",
+        "height_1": "6",
+        "width_2": "3",
+        "height_2": "3",
+        "width_3": "3",
+        "height_3": "3",
+        "width_4": "2",
+        "height_4": "2",
+        "width_5": "2",
+        "height_5": "2",
+        "width_6": "1",
+        "height_6": "4",
+        "block_alignment": "center",
+        "color_scheme": "light"
+      }
+    },
+    "f9008be2-cc52-4777-becc-c975f680a054": {
+      "type": "map",
+      "settings": {
+        "heading": "Visit us in person",
+        "address": "<p>123 Fake St.<br\/>Toronto, Canada<\/p><p>Mon - Fri, 10am - 9pm<br\/>Saturday, 11am - 9pm<br\/>Sunday, 11am - 5pm<\/p>",
+        "map_address": "80 Spadina Ave, Toronto",
+        "button_text": "Get directions",
+        "buttons_style": "outlined",
+        "override_button_colors": false,
+        "button_background_color": "#e68819",
+        "button_text_color": "#ffffff",
+        "layout": "right",
+        "text_alignment": "center",
+        "section_padding_top": 0,
+        "section_padding_bottom": 0,
+        "colors": "white"
+      }
+    }
+  },
+  "order": [
+    "image_with_text_overlay_h9kPCd",
+    "057a50d5-3fee-4ea2-a832-2d38f47b959a",
+    "1645633383c94b2bb2",
+    "collage_wzhYzy",
+    "f9008be2-cc52-4777-becc-c975f680a054"
+  ]
+}

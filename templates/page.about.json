@@ -1,0 +1,378 @@
+{
+  "sections": {
+    "video_hero_EijrCi": {
+      "type": "video-hero",
+      "settings": {
+        "url": "",
+        "video_alt_text": "",
+        "desktopHeight": "750",
+        "mobileHeight": "250",
+        "textAlignment": "center",
+        "link": "",
+        "title": "Our story",
+        "subheading": "",
+        "textShadow": true,
+        "heading--text-size": 50,
+        "subheading--text-size": 24,
+        "button_label": "",
+        "buttons_style": "filled",
+        "override_button_colors": false,
+        "button-background": "#e68819",
+        "button-text": "#ffffff",
+        "section_margin_top": 0,
+        "section_margin_bottom": 0,
+        "textColor": "#ffffff"
+      }
+    },
+    "63d055aa-9706-43b0-b3c8-49b4a2e53ef9": {
+      "type": "rich-text",
+      "blocks": {
+        "richtext_iiy6iH": {
+          "type": "richtext",
+          "settings": {
+            "text": "<p>About us<\/p>",
+            "text_size": 14,
+            "text_bottom_spacing": 20
+          }
+        },
+        "heading_cwnMCC": {
+          "type": "heading",
+          "settings": {
+            "heading": "Our mission is to create elegant, high-quality pieces that celebrate individuality and support ethical craftsmanship.",
+            "heading--text-size": 48,
+            "heading_bottom_spacing": 20
+          }
+        },
+        "a52c67a4-24a0-4020-93a2-4b06cdc1c155": {
+          "type": "richtext",
+          "settings": {
+            "text": "<p>From concept to creation, we prioritize craftsmanship to ensure every piece is as beautiful as it is enduring.<\/p>",
+            "text_size": 16,
+            "text_bottom_spacing": 20
+          }
+        }
+      },
+      "block_order": [
+        "richtext_iiy6iH",
+        "heading_cwnMCC",
+        "a52c67a4-24a0-4020-93a2-4b06cdc1c155"
+      ],
+      "settings": {
+        "section_width": "full-width",
+        "text_alignment_desktop": "left",
+        "text_alignment_mobile": "left",
+        "section_padding_top": 60,
+        "section_padding_bottom": 60,
+        "colors": "white"
+      }
+    },
+    "image_with_text_6HixDj": {
+      "type": "image-with-text",
+      "settings": {
+        "layout": "left",
+        "title": "",
+        "text": "<h2>Women-led<\/h2><p>We believe in jewelry you can feel good about wearing. That’s why every piece is sustainably crafted, rigorously inspected, and made to stand the test of time.<\/p>",
+        "text_alignment": "center",
+        "text_overlapping_image": false,
+        "button_link": "",
+        "button_label": "",
+        "buttons_style": "filled",
+        "override_button_colors": false,
+        "button_background_color": "#e68819",
+        "button_text_color": "#ffffff",
+        "section-width": "full",
+        "section_padding_top": 0,
+        "section_padding_bottom": 0,
+        "colors": "dark"
+      }
+    },
+    "8e700b4c-da55-45f7-9f69-8263da89d7a8": {
+      "type": "template--product--info-columns",
+      "blocks": {
+        "63cc8e24-38f9-49c8-af78-5c6b3961c78c": {
+          "type": "image_and_text",
+          "settings": {
+            "grid_image_size": "square",
+            "heading": "Craftsmanship",
+            "text": "<p>Use text paired with images to create a captivating brand story, explain details of your products, or highlight store promotions.<\/p>",
+            "button_link": "",
+            "button_text": ""
+          }
+        },
+        "template--14773137178694__8e700b4c-da55-45f7-9f69-8263da89d7a8-1686321924a56b1582-0": {
+          "type": "image_and_text",
+          "settings": {
+            "grid_image_size": "square",
+            "heading": "Sustainability",
+            "text": "<p>Our ethos is rooted in sustainability, quality, and care. From ethically sourced materials to meticulous craftsmanship, every detail reflects our promise to you.\"<\/p>",
+            "button_link": "",
+            "button_text": ""
+          }
+        },
+        "template--14773137178694__8e700b4c-da55-45f7-9f69-8263da89d7a8-1686321924a56b1582-1": {
+          "type": "image_and_text",
+          "settings": {
+            "grid_image_size": "square",
+            "heading": "Ethically sourced",
+            "text": "<p>Use text paired with images to create a captivating brand story, explain details of your products, or highlight store promotions.<\/p>",
+            "button_link": "",
+            "button_text": ""
+          }
+        },
+        "537c5daf-2647-4d9a-9244-83f6ef7c9203": {
+          "type": "image_and_text",
+          "settings": {
+            "grid_image_size": "square",
+            "heading": "Transparency",
+            "text": "<p>Use text paired with images to create a captivating brand story, explain details of your products, or highlight store promotions.<\/p>",
+            "button_link": "",
+            "button_text": ""
+          }
+        }
+      },
+      "block_order": [
+        "63cc8e24-38f9-49c8-af78-5c6b3961c78c",
+        "template--14773137178694__8e700b4c-da55-45f7-9f69-8263da89d7a8-1686321924a56b1582-0",
+        "template--14773137178694__8e700b4c-da55-45f7-9f69-8263da89d7a8-1686321924a56b1582-1",
+        "537c5daf-2647-4d9a-9244-83f6ef7c9203"
+      ],
+      "settings": {
+        "title": "Our ethos",
+        "description": "",
+        "maximum_width": 500,
+        "override_border_radius": false,
+        "buttons_style": "underlined",
+        "override_button_colors": false,
+        "button_background_color": "#e68819",
+        "button_text_color": "#ffffff",
+        "hover_navigation_desktop": "left-and-right",
+        "columns_per_row": 3,
+        "vertical_alignment": "top",
+        "text_alignment": "center",
+        "text_alignment_mobile": "center",
+        "section_width": "full",
+        "section_padding_top": 60,
+        "section_padding_bottom": 60,
+        "colors": "white"
+      }
+    },
+    "image_with_text_overlay_cMrfRm": {
+      "type": "image-with-text-overlay",
+      "blocks": {
+        "heading_RDX3nA": {
+          "type": "heading",
+          "settings": {
+            "title": "Designed and manufactured in London",
+            "font_size_desktop": 48,
+            "font_size_mobile": 28,
+            "heading_bottom_spacing": 25
+          }
+        },
+        "text_LaApbF": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We put care into every step of the process, creating timeless designs you’ll cherish forever.<\/p>",
+            "font_size_desktop": 17,
+            "font_size_mobile": 16,
+            "text_bottom_spacing": 20
+          }
+        }
+      },
+      "block_order": [
+        "heading_RDX3nA",
+        "text_LaApbF"
+      ],
+      "settings": {
+        "height_desktop": "650px",
+        "text_position_desktop": "center",
+        "text_alignment_desktop": "center",
+        "caption_width_desktop": 70,
+        "height_mobile": "original",
+        "text_position_mobile": "center",
+        "text_alignment_mobile": "center",
+        "section_link": "",
+        "animation_style": "parallax",
+        "section_margin_top": 0,
+        "section_margin_bottom": 0,
+        "text_color": "#ffffff",
+        "caption_bg_color": "rgba(0,0,0,0)",
+        "image_overlay_color": "#242424",
+        "image_overlay_opacity": 18
+      }
+    },
+    "events_calendar_TG3Dtp": {
+      "type": "events-calendar",
+      "blocks": {
+        "event_df4wDR": {
+          "type": "event",
+          "settings": {
+            "grid_image_size": "square",
+            "day": 10,
+            "month": "Jan",
+            "tbc": false,
+            "day_time": "Saturday, 7:30pm",
+            "price": "",
+            "event_heading": "Sip & stones",
+            "event_location": "Fore St. Store",
+            "url": "",
+            "btn_text": "Sign up"
+          }
+        },
+        "event_w7qzNR": {
+          "type": "event",
+          "settings": {
+            "grid_image_size": "square",
+            "day": 16,
+            "month": "May",
+            "tbc": false,
+            "day_time": "Thursday, 5:30pm",
+            "price": "",
+            "event_heading": "Meet the makers",
+            "event_location": "Fore St. Store",
+            "url": "",
+            "btn_text": "Sign up"
+          }
+        },
+        "event_wmmdXr": {
+          "type": "event",
+          "settings": {
+            "grid_image_size": "square",
+            "day": 21,
+            "month": "Aug",
+            "tbc": false,
+            "day_time": "Saturday, 1:30pm",
+            "price": "80",
+            "event_heading": "Make your own necklace",
+            "event_location": "Fore St. Store",
+            "url": "",
+            "btn_text": "Sign up"
+          }
+        }
+      },
+      "block_order": [
+        "event_df4wDR",
+        "event_w7qzNR",
+        "event_wmmdXr"
+      ],
+      "settings": {
+        "title": "Our upcoming events",
+        "description": "",
+        "layout": "list",
+        "cards_per_row": 4,
+        "expand_card": false,
+        "section_padding_top": 40,
+        "section_padding_bottom": 60,
+        "buttons_style": "filled",
+        "override_button_colors": true,
+        "button_background_color": "#f2efe8",
+        "button_text_color": "#242424",
+        "colors": "accent"
+      }
+    },
+    "gallery_slideshow_L7bqhD": {
+      "type": "gallery-slideshow",
+      "blocks": {
+        "image_9pfWqy": {
+          "type": "image",
+          "settings": {
+            "link": "",
+            "button_label": "",
+            "subheading": "",
+            "title": "",
+            "text_color": "#ffffff",
+            "overlay_color": "#242424",
+            "overlay_opacity": 0
+          }
+        },
+        "image_WLh6kD": {
+          "type": "image",
+          "settings": {
+            "link": "",
+            "button_label": "",
+            "subheading": "",
+            "title": "",
+            "text_color": "#ffffff",
+            "overlay_color": "#242424",
+            "overlay_opacity": 0
+          }
+        },
+        "image_A4rzXN": {
+          "type": "image",
+          "settings": {
+            "link": "",
+            "button_label": "",
+            "subheading": "",
+            "title": "",
+            "text_color": "#ffffff",
+            "overlay_color": "#242424",
+            "overlay_opacity": 0
+          }
+        },
+        "image_iCcTjm": {
+          "type": "image",
+          "settings": {
+            "link": "",
+            "button_label": "",
+            "subheading": "",
+            "title": "",
+            "text_color": "#ffffff",
+            "overlay_color": "#242424",
+            "overlay_opacity": 0
+          }
+        },
+        "image_eCrQdD": {
+          "type": "image",
+          "settings": {
+            "link": "",
+            "button_label": "",
+            "subheading": "",
+            "title": "",
+            "text_color": "#ffffff",
+            "overlay_color": "#242424",
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "image_9pfWqy",
+        "image_WLh6kD",
+        "image_A4rzXN",
+        "image_iCcTjm",
+        "image_eCrQdD"
+      ],
+      "settings": {
+        "title": "",
+        "description": "<h1>Follow us <a href=\"\/\" target=\"_blank\" title=\"\/\">@cloverandswift<\/a><\/h1>",
+        "image_shape": "natural",
+        "layout_style_desktop": "slider",
+        "hover_navigation_desktop": "left-and-right",
+        "peek_desktop": true,
+        "images_per_row_desktop": 4,
+        "text_position_desktop": "bottom_left",
+        "show_on_hover": false,
+        "layout_style_mobile": "slider",
+        "navigation_mobile": "peek",
+        "images_per_row_mobile": "1",
+        "text_position_mobile": "bottom_left",
+        "buttons_style": "filled",
+        "override_button_colors": false,
+        "button_background_color": "#e68819",
+        "button_text_color": "#ffffff",
+        "section_width": "full",
+        "remove_spacing": true,
+        "section_padding_top": 60,
+        "section_padding_bottom": 0,
+        "colors": "white"
+      }
+    }
+  },
+  "order": [
+    "video_hero_EijrCi",
+    "63d055aa-9706-43b0-b3c8-49b4a2e53ef9",
+    "image_with_text_6HixDj",
+    "8e700b4c-da55-45f7-9f69-8263da89d7a8",
+    "image_with_text_overlay_cMrfRm",
+    "events_calendar_TG3Dtp",
+    "gallery_slideshow_L7bqhD"
+  ]
+}
